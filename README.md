@@ -4,7 +4,7 @@
 
 A CI/CD pipeline that builds, tests, containerises, smoke-tests and publishes a Java application every time code is pushed. The application is a Java Swing Snake game. The game is only the subject: **the pipeline around it is the project.**
 
-> **Credit:** The Snake game source is an existing open-source Java game: **[ADD ORIGINAL AUTHOR / REPOSITORY LINK HERE]**. The Gradle build, unit tests, Dockerfile and GitHub Actions pipeline in this repository were added around it.
+> **Credit:** The Snake game source is an existing open-source Java game by **[ImKennyYip]**. The Gradle build, unit tests, Dockerfile and GitHub Actions pipeline in this repository were added around it.
 
 ## How the pipeline works
 
